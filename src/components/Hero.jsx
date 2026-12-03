@@ -38,7 +38,7 @@ const socialLinks = [
 const avatarSlides = [
   {
     type: 'photo',
-    src: 'amar-pic.jpeg',
+    src: 'amar-pic.jpg',
     label: 'Amar Preet Das',
     duration: 3000,
   },
