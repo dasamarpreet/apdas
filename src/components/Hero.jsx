@@ -157,7 +157,7 @@ export default function Hero() {
                 <path d="M5 12h14M12 5l7 7-7 7" />
               </svg>
             </a>
-            <a href="./Amar_Preet_Das_Systems_Engineer.pdf" download className="btn-secondary">
+            <a href="Amar_Preet_Das_Systems_Engineer.pdf" download className="btn-secondary">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" />
               </svg>
