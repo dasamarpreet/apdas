@@ -2,11 +2,23 @@ import { motion } from 'framer-motion';
 
 const experiences = [
   {
+    title: 'Systems Engineer | C1',
+    company: 'Tata Consultancy Services Limited',
+    location: 'Noida, India',
+    period: 'Oct 2026 – Present',
+    current: true,
+    first: false,
+    points: [
+      'Learned about the company culture in ILP program and worked on a group project as a training in Manufacturing (MFG) domain to create a ML based web application in FastAPI with a simple Streamlit UI.',
+    ],
+    stack: ['Python', 'FastAPI', 'Scikit-learn', 'Pandas', 'NumPy', 'PostgreSQL', 'Streamlit', 'Prompt Engineering'],
+  },
+  {
     title: 'Associate Software Engineer',
     company: 'IOTA Analytics Pvt. Ltd.',
     location: 'Mohali, India',
-    period: 'Oct 2025 – Present',
-    current: true,
+    period: 'Oct 2025 – Oct 2026',
+    current: false,
     first: false,
     points: [
       'Building Lexi — an AI Chat Agent fine-tuned for the app, integrating DB-tool use for real-time data queries and intelligent responses.',

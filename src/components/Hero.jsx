@@ -38,7 +38,7 @@ const socialLinks = [
 const avatarSlides = [
   {
     type: 'photo',
-    src: 'amar-pic.jpg',
+    src: 'amar-pic.jpeg',
     label: 'Amar Preet Das',
     duration: 3000,
   },
@@ -126,6 +126,7 @@ export default function Hero() {
             <span className="hero-role-prefix">&gt;_</span>
             <TypeAnimation
               sequence={[
+                'Systems Engineer', 2000,
                 'Software Engineer', 2000,
                 'Python Developer', 2000,
                 'GenAI Engineer', 2000,
@@ -139,7 +140,7 @@ export default function Hero() {
           </motion.div>
 
           <motion.p className="hero-description" variants={itemVariants}>
-            2 years building{' '}
+            2+ years building{' '}
             <strong style={{ color: 'var(--clr-primary-light)' }}>production-grade microservices</strong>,
             RESTful APIs, and AI-powered backends using Python, Django, Flask &amp; FastAPI.
             Passionate about <strong style={{ color: 'var(--clr-accent)' }}>GenAI integration</strong> and
@@ -156,7 +157,7 @@ export default function Hero() {
                 <path d="M5 12h14M12 5l7 7-7 7" />
               </svg>
             </a>
-            <a href="./Amar_Preet_Das_Resume_8_June_2026.pdf" download className="btn-secondary">
+            <a href="./Amar_Preet_Das_Systems_Engineer.pdf" download className="btn-secondary">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" />
               </svg>

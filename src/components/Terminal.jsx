@@ -54,7 +54,7 @@ const COMMANDS = {
   date:  { run: () => `  ${now()}` },
   about: {
     run: () => `
-  Python Developer with 2 years of hands-on experience building and
+  Python Developer with 2+ years of hands-on experience building and
   deploying scalable microservices, RESTful APIs, and cloud-native
   applications on AWS and GCP.
 
@@ -69,8 +69,18 @@ const COMMANDS = {
   experience: {
     run: () => `
   ┌─ Current ─────────────────────────────────────────────┐
+  │  Systems Engineer | C1                                │
+  │  Tata Consultancy Services  |  Oct 2026 – Present    │
+  │  Noida, India                                         │
+  │                                                       │
+  │  • Worked on a training project in MFG Domain         │
+  │  • FastAPI Backend + Streamlit UI                    │
+  │  • Supervised Leaning ML Model - Scikit-learn         │
+  └───────────────────────────────────────────────────────┘
+
+  ┌─ Previous ────────────────────────────────────────────┐
   │  Associate Software Engineer                          │
-  │  IOTA Analytics Pvt. Ltd.  |  Oct 2025 – Present     │
+  │  IOTA Analytics Pvt. Ltd.  |  Oct 2025 – Oct 2026    │
   │  Mohali, India                                        │
   │                                                       │
   │  • Building Lexi — AI Chat Agent with DB-tool use     │
@@ -80,7 +90,7 @@ const COMMANDS = {
   │  • RAG chatbot with vector-DB embeddings              │
   └───────────────────────────────────────────────────────┘
 
-  ┌─ Previous ────────────────────────────────────────────┐
+  ┌─ First ───────────────────────────────────────────────┐
   │  Software Development Engineer                        │
   │  Zestminds Tech. Pvt. Ltd.  |  Jul 2024 – Sep 2025   │
   │  Mohali, India                                        │

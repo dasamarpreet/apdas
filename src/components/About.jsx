@@ -53,7 +53,7 @@ export default function About() {
           {/* Left column */}
           <SectionReveal delay={0.1}>
             <p className="about-bio">
-              I'm a <strong>Python-focused Software Engineer</strong> with 2 years of hands-on experience
+              I'm a <strong>Python-focused Software Engineer</strong> with 2+ years of hands-on experience
               building and deploying scalable microservices, RESTful APIs, and cloud-native applications
               on <strong>AWS and GCP</strong>.
             </p>
